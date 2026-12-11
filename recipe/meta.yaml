@@ -3,7 +3,7 @@
 
 package:
   name: r-downlit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b696ce388a804738b44eb1ceb0e3f0531b309ea91408f40a0cb43c63541b658b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
